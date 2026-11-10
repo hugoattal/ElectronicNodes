@@ -30,11 +30,28 @@ UE 5.04 | EN 3.14 | ❎*
 UE 5.05 | EN 3.15 | ❎*
 UE 5.06 | EN 3.16 | ✅
 UE 5.07 | EN 3.21 | ✅
-UE 5.08 | EN 3.23 | ✅
+UE 5.08 | EN 3.24 | ✅
 
 *(\* those versions will not receive updates, as Epic Game does not allow it for versions before the 3 last ones)*
 
 ## Changelog
+
+**Version 3.24**
+> - Features:
+>   - Add a "Never show this again" option to the update popup
+> - Bugfixes:
+>   - Fix the update popup showing on every launch and global settings not saving when the plugin folder is read-only (Fab install, source control). Both are now stored in your user folder and shared across engine versions
+>   - Fix missing attribute wires (curves, etc.) on Anim Graphs ([issue](https://github.com/hugoattal/ElectronicNodes/issues/99))
+>   - Fix wire alignment "Left" being ignored on some Subway wires depending on zoom ([issue](https://github.com/hugoattal/ElectronicNodes/issues/101))
+>   - Fix ribbon wires grouping differently depending on zoom
+>   - Fix hover and Alt-click detection on curved wire parts
+>   - Fix slice line not cutting curved wires
+>   - Fix short wires not being hoverable or sliceable
+>   - Fix short spline wires orientation on Behavior Trees
+>   - Fix bubbles not following the wire on 45-degree corners
+>   - Fix hot patch failing on Linux when the patch crosses a memory page
+>   - Improve performance when bubbles are displayed on selection
+>   - Clean up the module on shutdown
 
 **Version 3.23**
 > - Bugfixes:
