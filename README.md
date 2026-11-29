@@ -30,11 +30,16 @@ UE 5.04 | EN 3.14 | ❎*
 UE 5.05 | EN 3.15 | ❎*
 UE 5.06 | EN 3.16 | ✅
 UE 5.07 | EN 3.21 | ✅
-UE 5.08 | EN 3.24 | ✅
+UE 5.08 | EN 3.25 | ✅
 
 *(\* those versions will not receive updates, as Epic Game does not allow it for versions before the 3 last ones)*
 
 ## Changelog
+
+**Version 3.25**
+> - Bugfixes:
+>   - Fix the update popup showing on every launch and "Never show this again" being ignored ([issue](https://github.com/hugoattal/ElectronicNodes/issues/123))
+>   - Fix global settings not being saved
 
 **Version 3.24**
 > - Features:
